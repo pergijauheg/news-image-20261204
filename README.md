@@ -1,8 +1,8 @@
 # The Friday Globe — 4 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261204)
-[![Competition](https://img.shields.io/badge/competition-news--image--20261204-red)](https://make.fun/bounty/news-image-20261204)
-[![Prize](https://img.shields.io/badge/prize-%24100%20USDC-gold)](https://make.fun/bounty/news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/pergijauheg/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/pergijauheg/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![Stories](https://img.shields.io/badge/stories-40%20dated-green)](https://make.fun/bounty/news-image-20261204)
 [![Regions](https://img.shields.io/badge/regions-10-blue)](https://make.fun/bounty/news-image-20261204)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
